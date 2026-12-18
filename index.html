@@ -199,15 +199,20 @@ summary{cursor:pointer;font-weight:600}
 </article>
 <article class="page" hidden>
 <h2 tabindex="-1">Fotos in iCloud sichern</h2>
+<details>
+<summary>Dein iPhone ist schon voll?</summary>
+<p>Schaff am besten zuerst etwas Platz. Geh zu <b>Einstellungen → Allgemein → iPhone-Speicher</b>, wähle eine selten genutzte App und tippe auf <b>„App auslagern“</b>. Deine Dokumente und Daten bleiben erhalten.</p>
+<p>Lass deine Fotos in der Mediathek. Wenn du Platz sparen möchtest, folge unten den Schritten für die ganze Mediathek und aktiviere danach <b>„iPhone-Speicher optimieren“</b>.</p>
+</details>
 <details class="selected-photos">
-<summary>Du möchtest nur einzelne Fotos sichern?</summary>
+<summary>Fotos manuell in iCloud Drive sichern</summary>
 <ol>
 <li>Öffne die <b>Fotos-App</b>, tippe auf <b>„Auswählen“</b> und markiere deine Lieblingsbilder.</li>
 <li>Tippe auf <b>„Teilen“</b> (das Quadrat mit dem Pfeil nach oben) und dann auf <b>„In ‚Dateien‘ sichern“</b>.</li>
 <li>Wähle <b>iCloud Drive</b> als Speicherort, öffne den gewünschten Ordner und tippe auf <b>„Sichern“</b>.</li>
 </ol>
 <p>Die Kopien findest du in der <b>Dateien-App → Durchsuchen → iCloud Drive</b>. Die Bilder bleiben auch in der Fotos-App. Dadurch allein wird auf deinem iPhone noch kein Platz frei.</p>
-<button data-go="5">Direkt zum Weihnachtsgruß →</button>
+<button data-go="5">Weiter →</button>
 </details>
 <h3>Die ganze Mediathek synchronisieren</h3>
 <p class="note warn"><b>Bitte keine Fotos löschen!</b> Bei aktiver Synchronisierung verschwindet ein in der Fotos-App gelöschtes Bild auch aus iCloud-Fotos und von deinen anderen synchronisierten Geräten.</p>
@@ -266,7 +271,7 @@ function show(n) {
   [...$('#track').children].forEach((el,i) => el.classList.toggle('done',i<n));
   if(n>0 && n<=4) {
     pages[n-1].append(controls);
-    $('#next span').textContent = n === 4 ? 'Zum Abschluss' : 'Weiter';
+    $('#next span').textContent = n === 3 ? 'Zu Schritt 4' : 'Weiter';
   }
   window.scrollTo(0,0);
   (n ? pages[n-1].querySelector('h2') : $('h1')).focus({preventScroll:true});
