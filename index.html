@@ -51,6 +51,7 @@ h2{font-size:clamp(34px,4.2vw,45px);line-height:1.09;outline:none}
 .warn{color:#782d25;background:#f8e2d7}
 summary{cursor:pointer;font-weight:600}
 .page a{display:inline-block;margin-top:20px;text-underline-offset:4px;font-size:15px}
+.page #drive-cleanup a{display:inline;margin:0;font:inherit}
 .page footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:26px;gap:8px;border-top:1px solid #dedacc;padding-top:21px}
 .page .primary{background:#154c40;color:#fff9ed;font-size:16px;box-shadow:none;min-height:49px;gap:13px}
 .back{font-size:16px}
@@ -202,15 +203,16 @@ summary{cursor:pointer;font-weight:600}
 <details>
 <summary>Dein iPhone ist schon voll?</summary>
 <p>Schaff am besten zuerst etwas Platz. Geh zu <b>Einstellungen → Allgemein → iPhone-Speicher</b>, wähle eine selten genutzte App und tippe auf <b>„App auslagern“</b>. Deine Dokumente und Daten bleiben erhalten.</p>
-<p>Lass deine Fotos in der Mediathek. Wenn du Platz sparen möchtest, öffne unten „Die ganze Mediathek synchronisieren“ und aktiviere danach <b>„iPhone-Speicher optimieren“</b>.</p>
+<p>Lass die Bilder zunächst in der Fotos-App, bis du die Kopien in iCloud Drive überprüft hast.</p>
 </details>
 <h3>Fotos manuell in iCloud Drive sichern</h3>
 <ol>
-<li>Öffne die <b>Fotos-App</b>, tippe auf <b>„Auswählen“</b> und markiere deine Lieblingsbilder.</li>
+<li>Öffne die <b>Fotos-App</b>, tippe auf <b>„Auswählen“</b> und markiere die Bilder, die du auslagern möchtest. Probier es zuerst mit ein paar Fotos.</li>
 <li>Tippe auf <b>„Teilen“</b> (das Quadrat mit dem Pfeil nach oben) und dann auf <b>„In ‚Dateien‘ sichern“</b>.</li>
-<li>Wähle <b>iCloud Drive</b> als Speicherort, öffne den gewünschten Ordner und tippe auf <b>„Sichern“</b>.</li>
+<li>Wähle <b>iCloud Drive</b> als Speicherort, lege am besten einen neuen Ordner an und tippe auf <b>„Sichern“</b>.</li>
 </ol>
-<p>Die Kopien findest du in der <b>Dateien-App → Durchsuchen → iCloud Drive</b>. Die Bilder bleiben auch in der Fotos-App. Dadurch allein wird auf deinem iPhone noch kein Platz frei.</p>
+<p class="note"><b>Noch nichts löschen.</b> Warte, bis der Upload fertig ist. Im nächsten Schritt prüfst du die Kopien, bevor du die Bilder aus deiner Mediathek entfernst.</p>
+<p>Du möchtest alle Bilder in der Fotos-App behalten? Dann wähle stattdessen diese Option und lass sie für den nächsten Schritt geöffnet.</p>
 <details id="library-sync">
 <summary>Die ganze Mediathek synchronisieren</summary>
 <p class="note warn"><b>Bitte keine Fotos löschen!</b> Bei aktiver Synchronisierung verschwindet ein in der Fotos-App gelöschtes Bild auch aus iCloud-Fotos und von deinen anderen synchronisierten Geräten.</p>
@@ -224,7 +226,22 @@ summary{cursor:pointer;font-weight:600}
 </details>
 </article>
 <article class="page" hidden>
-<h2 tabindex="-1">Platz auf dem iPhone schaffen</h2>
+<h2 tabindex="-1" id="storage-title">Upload prüfen und Platz schaffen</h2>
+<div id="drive-cleanup">
+<p>Öffne in Safari <a href="https://www.icloud.com/iclouddrive/" target="_blank" rel="noopener noreferrer">iCloud Drive auf iCloud.com ↗</a> oder nutze iCloud Drive auf einem anderen Gerät mit demselben Apple Account.</p>
+<ol>
+<li><b>Öffne den Ordner, in dem du die Bilder gesichert hast.</b> Vergleiche ihn mit deiner Auswahl in der Fotos-App. Öffne jedes Foto und spiele Videos ab. Prüfe bei Live Photos auch, ob die Bewegung erhalten ist, wenn du sie behalten möchtest.</li>
+<li><b>Fehlt etwas oder lässt sich eine Datei nicht öffnen?</b> Lass die Originale in der Fotos-App und prüfe den Upload später noch einmal.</li>
+</ol>
+<p class="note warn"><b>Wichtig vor dem Löschen</b><br>Wenn iCloud-Fotos aktiv ist, löschst du die Bilder auch aus iCloud-Fotos und von allen synchronisierten Geräten. Die separat gespeicherten Dateien in <b>iCloud Drive</b> bleiben erhalten.</p>
+<h3>Alles geprüft?</h3>
+<p>Mach für unersetzliche Bilder vorher noch eine zweite Kopie, zum Beispiel auf einer externen Festplatte.</p>
+<p>Öffne die <b>Fotos-App</b>, tippe auf <b>„Auswählen“</b> und markiere nur die Bilder, deren Kopien du geprüft hast. Tippe auf den <b>Papierkorb</b> und bestätige das Löschen.</p>
+<p>Die Kopien findest du unter <b>Dateien → Durchsuchen → iCloud Drive</b>. Ist eine Datei noch auf dem iPhone geladen, halte sie gedrückt und wähle <b>„Download entfernen“</b>. Mit „Löschen“ würdest du die Kopie aus iCloud Drive entfernen.</p>
+<details><summary>Der Speicher ist noch voll?</summary>
+<p>Die Fotos-App bewahrt gelöschte Bilder normalerweise 30 Tage unter „Zuletzt gelöscht“ auf. Lass sie dort als Sicherheitsnetz.</p></details>
+</div>
+<div id="photo-optimization" hidden>
 <ol>
 <li>Wähle unter <b>iCloud → Fotos</b> die Option <b>„iPhone-Speicher optimieren“</b> bzw. „Speicher optimieren“. Ab iOS 27 tippst du vorher auf „iPhone-Speicher“.</li>
 <li>Schau in der <b>Fotos-App → Sammlungen → Profilbild</b> nach, ob die Synchronisierung abgeschlossen ist. Unter iOS 18 tippst du direkt auf dein Profilbild.</li>
@@ -233,6 +250,7 @@ summary{cursor:pointer;font-weight:600}
 <p class="note"><b>Den Rest macht dein iPhone.</b> Die Originale bleiben in iCloud. Bei Bedarf behält dein iPhone kleinere Versionen. Das spart nach und nach Platz. Ein Teil der Mediathek bleibt auf dem Gerät.</p>
 <p><strong>Nichts von Hand löschen.</strong> Zum Laden der Originale brauchst du eventuell Internet.</p>
 <a href="https://support.apple.com/de-de/101559" target="_blank" rel="noopener noreferrer">Apple-Hilfe, falls der Upload pausiert ↗</a>
+</div>
 </article>
 <article class="page" id="end" hidden>
 <svg viewBox="-22 -22 44 44" aria-hidden="true"><use href="#heart" fill="currentColor"/></svg>
@@ -252,7 +270,7 @@ const controls = $('#controls');
 let step = 0;
 const librarySync = $('#library-sync');
 function updateNextLabel() {
-  $('#next span').textContent = step === 3 && librarySync.open ? 'Zu Schritt 4' : 'Weiter';
+  $('#next span').textContent = step === 3 ? (librarySync.open ? 'Optimieren' : 'Upload prüfen') : 'Weiter';
 }
 librarySync.addEventListener('toggle', updateNextLabel);
 // Only the fragment of the gift link carries the nickname.
@@ -266,7 +284,7 @@ function greet() {
 greet();
 window.addEventListener('hashchange', greet);
 function show(n) {
-  const fromOptimization = step === 4;
+  const returningFromStorage = step === 4;
   step = n;
   $('#cover').hidden = n !== 0;
   $('#guide').hidden = n === 0;
@@ -276,7 +294,12 @@ function show(n) {
   [...$('#track').children].forEach((el,i) => el.classList.toggle('done',i<n));
   if(n>0 && n<=4) {
     pages[n-1].append(controls);
-    if(n === 3 && !fromOptimization) librarySync.open = false;
+    if(n === 3 && !returningFromStorage) librarySync.open = false;
+    if(n === 4) {
+      $('#drive-cleanup').hidden = librarySync.open;
+      $('#photo-optimization').hidden = !librarySync.open;
+      $('#storage-title').textContent = librarySync.open ? 'Platz auf dem iPhone schaffen' : 'Upload prüfen und Platz schaffen';
+    }
     updateNextLabel();
   }
   window.scrollTo(0,0);
@@ -284,7 +307,7 @@ function show(n) {
 }
 document.querySelectorAll('[data-go]').forEach(button => button.onclick = () => show(Number(button.dataset.go)));
 $('#back').onclick = () => show(step-1);
-$('#next').onclick = () => show(step === 3 && !librarySync.open ? 5 : step + 1);
+$('#next').onclick = () => show(step + 1);
 
 // Repeatable snow, forests and pine needles in the postcard.
 let seed = 127;
